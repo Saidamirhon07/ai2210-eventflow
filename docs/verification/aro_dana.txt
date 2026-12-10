@@ -5,3 +5,6 @@ Test score from saved predictions:
 Systems:       900
 Test Log Loss: 1.4540
 Accuracy:      0.5567
+
+Label-free prediction rerun:
+Max probability difference: 4.799999999693938e-07
