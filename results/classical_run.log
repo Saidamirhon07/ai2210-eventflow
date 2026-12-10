@@ -1,0 +1,10 @@
+uniform: loss=2.639057, accuracy=0.0408, fit=0.0s
+transition: loss=1.756334, accuracy=0.4515, fit=0.0s
+logistic_c0p1: loss=1.721892, accuracy=0.4700, fit=9.0s
+logistic_c1p0: loss=1.721803, accuracy=0.4700, fit=11.3s
+hgb_80_15: loss=1.549688, accuracy=0.5254, fit=69.3s
+hgb_140_31: loss=1.555769, accuracy=0.5146, fit=146.1s
+hgb_no_history: loss=1.694521, accuracy=0.4715, fit=32.0s
+hgb_no_sensor: loss=1.559725, accuracy=0.5123, fit=35.8s
+hgb_no_time: loss=1.556660, accuracy=0.5262, fit=53.7s
+Classical development complete. Best: hgb_80_15

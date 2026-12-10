@@ -1,0 +1,17 @@
+{
+  "selected_model": "tcn_h64",
+  "test_count": 900,
+  "log_loss": 1.454035012082189,
+  "accuracy": 0.5566666666666666,
+  "log_loss_ci95": [
+    1.3701465755701066,
+    1.5414892733097076
+  ],
+  "refit_seconds": 436.2811116160001,
+  "prediction_sha256_before_labels": "211b31f85393f1e7b6c1986f336f67dd823d0c1a92248978b485fd8f940e2061",
+  "evaluation_at_utc": "2026-11-26T13:57:47.739841+00:00",
+  "test_sha256": "5f27658692929f866c28c1aa7c127ac20283bde329cc903f0a71789ff732047a",
+  "test_labels_sha256": "72806f8686c10e98e6595089fc3858743a1b6e6acb6519e2281ae3cfaee3eb3e",
+  "refit_preprocessing": "Frozen local-training schema and scaling; predictive weights refitted using all training systems",
+  "refit_sample_count": 1197463
+}

@@ -1,0 +1,25 @@
+{
+  "name": "tcn_h32",
+  "architecture": "tcn",
+  "event_only": false,
+  "val_log_loss": 1.4796048402786255,
+  "val_accuracy": 0.5246153846153846,
+  "best_epoch": 10,
+  "epochs_ran": 10,
+  "parameters": 30254,
+  "train_seconds": 141.1663472209998,
+  "config": {
+    "name": "tcn_h32",
+    "architecture": "tcn",
+    "hidden": 32,
+    "seed": 2210,
+    "lr": 0.003,
+    "weight_decay": 0.0001,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "max_epochs": 10,
+    "patience": 2,
+    "event_only": false
+  },
+  "checkpoint": "results/deep/tcn_h32.pt"
+}

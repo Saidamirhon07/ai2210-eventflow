@@ -1,0 +1,34 @@
+{
+  "selected_at_utc": "2026-11-26T13:50:22.194923+00:00",
+  "selection_rule": "Minimum fixed-prefix local validation Log Loss across completed refittable experiments",
+  "selected": {
+    "name": "tcn_h64",
+    "architecture": "tcn",
+    "event_only": false,
+    "val_log_loss": 1.449626088142395,
+    "val_accuracy": 0.5330769230769231,
+    "best_epoch": 10,
+    "epochs_ran": 10,
+    "parameters": 109646,
+    "train_seconds": 302.69363481499977,
+    "config": {
+      "name": "tcn_h64",
+      "architecture": "tcn",
+      "hidden": 64,
+      "seed": 2210,
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "dropout": 0.1,
+      "batch_size": 32,
+      "max_epochs": 10,
+      "patience": 2,
+      "event_only": false
+    },
+    "checkpoint": "results/deep/tcn_h64.pt",
+    "family": "tcn",
+    "kind": "deep",
+    "probability_file": "results/deep/tcn_h64_validation.npz"
+  },
+  "test_labels_accessed_at_selection": false,
+  "records_sha256": "723e36ef3c0ebebb9d6492ed05a4aff08a82f896b62f315cca15427b501e7f39"
+}

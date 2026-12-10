@@ -1,0 +1,287 @@
+{
+  "procedure": {
+    "n_prefixes": 100,
+    "rollouts_per_prefix": 5,
+    "rollout_length": 20,
+    "total_generated_continuations": 500,
+    "total_generated_events": 10000,
+    "temperature": 1.0,
+    "sampling": "Full categorical distribution; no top-k, top-p or greedy decoding",
+    "torch_threads": 3,
+    "torch_deterministic_algorithms": true,
+    "seed": 2210,
+    "checkpoint_path": "results/deep/gru_event_only.pt",
+    "prefix_selection": "First sorted local-validation sequence indices with at least 20 future events",
+    "prefix_lengths": [
+      170,
+      105,
+      110,
+      114,
+      120,
+      116,
+      134,
+      163,
+      99,
+      143,
+      155,
+      206,
+      131,
+      143,
+      164,
+      117,
+      110,
+      100,
+      95,
+      92,
+      106,
+      101,
+      134,
+      93,
+      109,
+      95,
+      181,
+      118,
+      149,
+      93,
+      169,
+      162,
+      142,
+      94,
+      102,
+      147,
+      158,
+      131,
+      95,
+      141,
+      130,
+      114,
+      178,
+      97,
+      103,
+      161,
+      111,
+      103,
+      109,
+      97,
+      175,
+      108,
+      104,
+      154,
+      156,
+      100,
+      133,
+      95,
+      112,
+      147,
+      132,
+      107,
+      137,
+      90,
+      114,
+      112,
+      95,
+      179,
+      126,
+      154,
+      125,
+      113,
+      128,
+      169,
+      207,
+      95,
+      130,
+      140,
+      106,
+      163,
+      160,
+      211,
+      145,
+      211,
+      151,
+      132,
+      146,
+      162,
+      148,
+      125,
+      99,
+      126,
+      227,
+      142,
+      108,
+      157,
+      95,
+      144,
+      95,
+      92
+    ],
+    "train_window_bank_size": 5000,
+    "train_window_sampling": "Seed + 1000; system uniform, then legal start position uniform, with replacement",
+    "ngram_boundary_rule": "All n-grams stay inside each 20-event continuation",
+    "js_units": "Natural-log divergence in [0, ln(2)], not Jensen-Shannon distance"
+  },
+  "matched_size": {
+    "js_event": {
+      "mean": 0.002742276957321983,
+      "std": 0.0010552899192782408,
+      "real_reference": 0.0
+    },
+    "js_bigram": {
+      "mean": 0.03355486552748014,
+      "std": 0.004824204430549461,
+      "real_reference": 0.0
+    },
+    "distinct_bigram_ratio": {
+      "mean": 0.08336842105263158,
+      "std": 0.0028489197058367104,
+      "real_reference": 0.08105263157894736
+    },
+    "js_trigram": {
+      "mean": 0.1619254220255118,
+      "std": 0.007139273228790943,
+      "real_reference": 0.0
+    },
+    "distinct_trigram_ratio": {
+      "mean": 0.31777777777777777,
+      "std": 0.013540064007726605,
+      "real_reference": 0.3038888888888889
+    },
+    "duplicate_sequence_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "real_reference": 0.0
+    },
+    "event_entropy_nats": {
+      "mean": 2.1119776863567066,
+      "std": 0.025136724938407295,
+      "real_reference": 2.1288961430689253
+    },
+    "nearest_train_positional_similarity_mean": {
+      "mean": 0.6407999999999999,
+      "std": 0.0065916613990708375,
+      "real_reference": 0.6409999999999999
+    },
+    "exact_sampled_training_match_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "real_reference": 0.0
+    }
+  },
+  "matched_size_runs": [
+    {
+      "js_event": 0.002652792973358728,
+      "js_bigram": 0.028414014950541223,
+      "distinct_bigram_ratio": 0.08526315789473685,
+      "js_trigram": 0.16440639475387397,
+      "distinct_trigram_ratio": 0.33444444444444443,
+      "duplicate_sequence_rate": 0.0,
+      "event_entropy_nats": 2.0821083176779647,
+      "nearest_train_positional_similarity_mean": 0.6460000000000001,
+      "exact_sampled_training_match_rate": 0.0
+    },
+    {
+      "js_event": 0.0030281940226595874,
+      "js_bigram": 0.03745006626572036,
+      "distinct_bigram_ratio": 0.08368421052631579,
+      "js_trigram": 0.16102324075357272,
+      "distinct_trigram_ratio": 0.32166666666666666,
+      "duplicate_sequence_rate": 0.0,
+      "event_entropy_nats": 2.1207047211886847,
+      "nearest_train_positional_similarity_mean": 0.6405,
+      "exact_sampled_training_match_rate": 0.0
+    },
+    {
+      "js_event": 0.003723550416463729,
+      "js_bigram": 0.031290360740528995,
+      "distinct_bigram_ratio": 0.08,
+      "js_trigram": 0.15007658448937836,
+      "distinct_trigram_ratio": 0.30277777777777776,
+      "duplicate_sequence_rate": 0.0,
+      "event_entropy_nats": 2.1069092967553864,
+      "nearest_train_positional_similarity_mean": 0.6325,
+      "exact_sampled_training_match_rate": 0.0
+    },
+    {
+      "js_event": 0.003317124111116598,
+      "js_bigram": 0.03979337263384604,
+      "distinct_bigram_ratio": 0.08105263157894736,
+      "js_trigram": 0.16843446435519482,
+      "distinct_trigram_ratio": 0.305,
+      "duplicate_sequence_rate": 0.0,
+      "event_entropy_nats": 2.100691555144638,
+      "nearest_train_positional_similarity_mean": 0.6365,
+      "exact_sampled_training_match_rate": 0.0
+    },
+    {
+      "js_event": 0.0009897232630112715,
+      "js_bigram": 0.030826513046764096,
+      "distinct_bigram_ratio": 0.0868421052631579,
+      "js_trigram": 0.1656864257755391,
+      "distinct_trigram_ratio": 0.325,
+      "duplicate_sequence_rate": 0.0,
+      "event_entropy_nats": 2.1494745410168594,
+      "nearest_train_positional_similarity_mean": 0.6485,
+      "exact_sampled_training_match_rate": 0.0
+    }
+  ],
+  "pooled_unequal_size": {
+    "js_event": 0.0015109779850688912,
+    "js_bigram": 0.022820174809698595,
+    "distinct_bigram_ratio": 0.020421052631578947,
+    "js_trigram": 0.12661957481498107,
+    "distinct_trigram_ratio": 0.1458888888888889,
+    "duplicate_sequence_rate": 0.0,
+    "event_entropy_nats": 2.116821145611905,
+    "nearest_train_positional_similarity_mean": 0.6407999999999999,
+    "exact_sampled_training_match_rate": 0.0
+  },
+  "real_reference": {
+    "js_event": 0.0,
+    "js_bigram": 0.0,
+    "distinct_bigram_ratio": 0.08105263157894736,
+    "js_trigram": 0.0,
+    "distinct_trigram_ratio": 0.3038888888888889,
+    "duplicate_sequence_rate": 0.0,
+    "event_entropy_nats": 2.1288961430689253,
+    "nearest_train_positional_similarity_mean": 0.6409999999999999,
+    "exact_sampled_training_match_rate": 0.0
+  },
+  "within_prefix_duplicate_rate_mean": 0.0,
+  "shuffled_real_order_control": {
+    "js_event": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "js_bigram": {
+      "mean": 0.048202910994406545,
+      "std": 0.0025080245289351693
+    },
+    "distinct_bigram_ratio": {
+      "mean": 0.08515789473684211,
+      "std": 0.001761389529545421
+    },
+    "js_trigram": {
+      "mean": 0.19504591139426591,
+      "std": 0.007125839780505876
+    },
+    "distinct_trigram_ratio": {
+      "mean": 0.34877777777777774,
+      "std": 0.005616334202711172
+    },
+    "duplicate_sequence_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "event_entropy_nats": {
+      "mean": 2.1288961430689253,
+      "std": 0.0
+    }
+  },
+  "limitations": [
+    "Matched-size means and sample SD use five correlated draws conditioned on the same 100 real prefixes; SD is not a confidence interval.",
+    "Pooled results compare 500 generated sequences with 100 real sequences; pooled distinct-n-gram ratios are not a fair sample-size-controlled comparison.",
+    "The generator models event identity only and cannot assess future sensor realism or inter-arrival-time realism.",
+    "Local n-gram agreement does not establish long-range realism.",
+    "Nearest-neighbour similarity searches a sampled bank of 5,000 training windows only; low match rates do not prove absence of memorization.",
+    "A deterministic first-100-prefix subset is reproducible but may not represent all held-out systems."
+  ]
+}

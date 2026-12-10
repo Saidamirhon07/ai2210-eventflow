@@ -1,0 +1,8 @@
+{
+  "seed": 2210,
+  "sample_count": 160000,
+  "max_samples": 160000,
+  "available_train_targets": 956622,
+  "sample_sha256": "ba1f0d52c6655a75b523db8dd7709ad54c55e7448fd85d7eae24032bf5fce7b1",
+  "sampling": "Uniform target rows without replacement, sorted by system and current position"
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "name": "gru_event_only",
+    "epoch": 1,
+    "train_log_loss": 1.7656323623418315,
+    "val_log_loss": 1.572644829750061,
+    "epoch_seconds": 13.211052811999707
+  },
+  {
+    "name": "gru_event_only",
+    "epoch": 2,
+    "train_log_loss": 1.6275676265799595,
+    "val_log_loss": 1.5431065559387207,
+    "epoch_seconds": 11.56270238199977
+  },
+  {
+    "name": "gru_event_only",
+    "epoch": 3,
+    "train_log_loss": 1.6089606130854452,
+    "val_log_loss": 1.5342166423797607,
+    "epoch_seconds": 11.238854680000259
+  },
+  {
+    "name": "gru_event_only",
+    "epoch": 4,
+    "train_log_loss": 1.5982092977557578,
+    "val_log_loss": 1.5195263624191284,
+    "epoch_seconds": 9.782679044999895
+  },
+  {
+    "name": "gru_event_only",
+    "epoch": 5,
+    "train_log_loss": 1.5907017788589823,
+    "val_log_loss": 1.518667221069336,
+    "epoch_seconds": 10.496440551999967
+  },
+  {
+    "name": "gru_event_only",
+    "epoch": 6,
+    "train_log_loss": 1.5848265799370471,
+    "val_log_loss": 1.5165854692459106,
+    "epoch_seconds": 10.788004349999937
+  },
+  {
+    "name": "gru_event_only",
+    "epoch": 7,
+    "train_log_loss": 1.5809088045587463,
+    "val_log_loss": 1.5066516399383545,
+    "epoch_seconds": 11.83164900499969
+  },
+  {
+    "name": "gru_event_only",
+    "epoch": 8,
+    "train_log_loss": 1.577018483508803,
+    "val_log_loss": 1.5080480575561523,
+    "epoch_seconds": 8.968242806000035
+  },
+  {
+    "name": "gru_event_only",
+    "epoch": 9,
+    "train_log_loss": 1.574274436781009,
+    "val_log_loss": 1.5093796253204346,
+    "epoch_seconds": 11.0150453199999
+  }
+]

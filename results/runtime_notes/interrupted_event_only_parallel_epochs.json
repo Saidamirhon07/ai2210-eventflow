@@ -1,0 +1,9 @@
+[
+  {
+    "name": "gru_event_only",
+    "epoch": 1,
+    "train_log_loss": 1.7656323623418315,
+    "val_log_loss": 1.572644829750061,
+    "epoch_seconds": 9.459979958000076
+  }
+]

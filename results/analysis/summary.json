@@ -1,0 +1,12 @@
+{
+  "validation": {
+    "ece10": 0.02271890923380853,
+    "confident_errors_80pct": 27,
+    "mean_confidence": 0.5337010025978088
+  },
+  "test": {
+    "ece10": 0.03968414750364092,
+    "confident_errors_80pct": 22,
+    "mean_confidence": 0.5476914644241333
+  }
+}

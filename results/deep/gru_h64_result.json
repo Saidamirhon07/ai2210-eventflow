@@ -1,0 +1,25 @@
+{
+  "name": "gru_h64",
+  "architecture": "gru",
+  "event_only": false,
+  "val_log_loss": 1.4679275751113892,
+  "val_accuracy": 0.5323076923076923,
+  "best_epoch": 10,
+  "epochs_ran": 10,
+  "parameters": 34766,
+  "train_seconds": 201.04934298099988,
+  "config": {
+    "name": "gru_h64",
+    "architecture": "gru",
+    "hidden": 64,
+    "seed": 2210,
+    "lr": 0.003,
+    "weight_decay": 0.0001,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "max_epochs": 10,
+    "patience": 2,
+    "event_only": false
+  },
+  "checkpoint": "results/deep/gru_h64.pt"
+}

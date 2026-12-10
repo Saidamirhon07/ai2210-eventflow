@@ -1,0 +1,70 @@
+generation step 1/20
+generation step 2/20
+generation step 3/20
+generation step 4/20
+generation step 5/20
+generation step 6/20
+generation step 7/20
+generation step 8/20
+generation step 9/20
+generation step 10/20
+generation step 11/20
+generation step 12/20
+generation step 13/20
+generation step 14/20
+generation step 15/20
+generation step 16/20
+generation step 17/20
+generation step 18/20
+generation step 19/20
+generation step 20/20
+{
+  "matched_size": {
+    "js_event": {
+      "mean": 0.002742276957321983,
+      "std": 0.0010552899192782408,
+      "real_reference": 0.0
+    },
+    "js_bigram": {
+      "mean": 0.03355486552748014,
+      "std": 0.004824204430549461,
+      "real_reference": 0.0
+    },
+    "distinct_bigram_ratio": {
+      "mean": 0.08336842105263158,
+      "std": 0.0028489197058367104,
+      "real_reference": 0.08105263157894736
+    },
+    "js_trigram": {
+      "mean": 0.1619254220255118,
+      "std": 0.007139273228790943,
+      "real_reference": 0.0
+    },
+    "distinct_trigram_ratio": {
+      "mean": 0.31777777777777777,
+      "std": 0.013540064007726605,
+      "real_reference": 0.3038888888888889
+    },
+    "duplicate_sequence_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "real_reference": 0.0
+    },
+    "event_entropy_nats": {
+      "mean": 2.1119776863567066,
+      "std": 0.025136724938407295,
+      "real_reference": 2.1288961430689253
+    },
+    "nearest_train_positional_similarity_mean": {
+      "mean": 0.6407999999999999,
+      "std": 0.0065916613990708375,
+      "real_reference": 0.6409999999999999
+    },
+    "exact_sampled_training_match_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "real_reference": 0.0
+    }
+  },
+  "within_prefix_duplicate_rate_mean": 0.0
+}

@@ -1,0 +1,8 @@
+{
+  "checkpoint": "results/deep/tcn_h64.pt",
+  "retrained": false,
+  "test_data_used": false,
+  "features": "All 136 precomputed causal features retained. Only explicit neural input rows are truncated.",
+  "interpretation": "Inference-time context sensitivity, not a retrained architecture comparison. Even one input row retains engineered historical summaries.",
+  "selection": "Diagnostic only. Does not modify the selected model, weights, hyperparameters, cutoffs or predictions for official evaluation."
+}

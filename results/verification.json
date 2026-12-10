@@ -1,0 +1,23 @@
+{
+  "unit_tests_passed": 18,
+  "unit_test_scope": "Causal preprocessing and model outputs; split, target, padding and class/ID alignment; immutable final selection and label-read ordering; calibration bins",
+  "generation_diagnostic_checks": "passed",
+  "saved_deep_checkpoints_checked": 5,
+  "validation_probability_max_error_on_32_systems": 0.0,
+  "final_reload_prediction_rows": 900,
+  "final_reload_max_probability_error": 0.0,
+  "final_prediction_shape": [
+    900,
+    14
+  ],
+  "tcn_61_row_context_matches_full": true,
+  "notebook_code_cells_executed": 7,
+  "notebook_format_validated": true,
+  "notebook_execution": "In-process IPython execution with actual captured outputs",
+  "report_pages": 9,
+  "report_content_pages": 7,
+  "report_visual_review": "passed",
+  "completed_model_and_baseline_trials": 14,
+  "generated_continuations": 500,
+  "generated_events": 10000
+}
