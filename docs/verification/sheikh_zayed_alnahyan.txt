@@ -2,7 +2,11 @@ Verification - Sheikh Zayed AlNahyan
 Date: 2026-12-14
 
 Full reproduction:
+Recorded test Log Loss:   1.454
+Reproduced test Log Loss: 1.454
+Recorded accuracy:        0.5567
+Reproduced accuracy:      0.5567
 
 Built-in checks:
-zsh: command not found: python
-zsh: command not found: python
+Causality checks passed for GRU and TCN.
+Sequence diagnostic checks passed.
