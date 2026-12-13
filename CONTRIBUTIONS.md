@@ -19,3 +19,9 @@ member is responsible for understanding and explaining the complete pipeline.
 - What I verified: both results are saved in docs/verification/aro_dana.txt. The test score matched (1.4540, accuracy 0.5567) and the maximum probability difference on the rerun was about 5e-07.
 - Parts of the pipeline I studied most closely: how Log Loss is computed, how predictions are matched to labels by sequence_id, and the label-free prediction path in src/predict.py.
 - Extra analysis: added (written with AI help) and ran scripts/validation_by_length.py (validation loss by prefix length) and described the result in docs/extra_analyses.md.
+
+## Sheikh Zayed AlNahyan
+
+- What I did: reran the full pipeline from the raw CSVs in a fresh folder with reproduce.py (features, all models, generation, final evaluation and report), and ran the built-in checks for the deep models and for generation.
+- What I verified: recorded vs reproduced test Log Loss and accuracy, plus the check outputs, are saved in docs/verification/sheikh_zayed_alnahyan.txt.
+- Parts of the pipeline I studied most closely: the stage order in reproduce.py, GRU and TCN training in src/deep.py, and the generation diagnostics in src/generation.py.
