@@ -1,0 +1,11 @@
+{
+  "tcn_h64": 1.4496,
+  "gru_h64": 1.4679,
+  "equal_weight_ensemble": 1.4459,
+  "tcn_temperature_cross_fitted": 1.4497,
+  "temperatures": {
+    "fitted_on_half_A": 1.0,
+    "fitted_on_half_B": 1.01
+  },
+  "note": "Validation only; exploratory; the final submitted model is unchanged."
+}
