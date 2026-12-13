@@ -2,3 +2,7 @@ Verification - Sheikh Zayed AlNahyan
 Date: 2026-12-14
 
 Full reproduction:
+
+Built-in checks:
+zsh: command not found: python
+zsh: command not found: python
